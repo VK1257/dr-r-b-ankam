@@ -1,0 +1,101 @@
+:root {
+    --primary-color: #004d99; /* Deep Professional Blue */
+    --secondary-color: #f7a900; /* Service Gold/Orange */
+    --light-bg: #f8f9fa;
+}
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: #333;
+}
+.navbar-brand, .nav-link {
+    font-weight: 600;
+}
+.hero-section {
+    /* Updated image path */
+    background: linear-gradient(rgba(0, 77, 153, 0.85), rgba(0, 77, 153, 0.9)), url('/images/rb 2.jpg') center/cover;
+    background: linear-gradient(rgba(0, 77, 153, 0.85), rgba(0, 77, 153, 0.9)), url('/images/rb 2.jpg') center / cover;
+    color: white;
+    padding: 8rem 0;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+}
+.service-card {
+    border: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: white;
+    border-bottom: 5px solid var(--primary-color);
+    min-height: 250px;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+.qualification-item {
+    border-left: 3px solid var(--secondary-color);
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+.inspiration-card {
+    background-color: var(--light-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    height: 100%;
+}
+.profile-photo {
+    width: 100%;
+    height: 400px;
+    background-size: cover;
+    background-position: top center; /* Adjusted for better visibility */
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+.section-heading {
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+    border-bottom: 3px solid var(--secondary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.timeline-item {
+    position: relative;
+    padding: 0 0 20px 20px;
+}
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    left: -5px;
+    top: 5px;
+    border: 2px solid white;
+}
+.timeline-container {
+    border-left: 2px solid #ccc;
+}
+.awards-card {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 2.5rem;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.awards-card:hover {
+    transform: translateY(-8px);
+}
+.awards-card h3 {
+    color: var(--secondary-color);
+}
+
+
+
+
+
+
+
+.profile-photo{
+    background-image: url('..images/rb4.jpeg');
+}
